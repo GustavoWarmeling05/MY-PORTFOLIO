@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <title>Gustavo Warmeling | Portfólio 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="space-bg" aria-hidden="true">
+    <div class="stars"></div><div class="planet planet-one"></div><div class="planet planet-two"></div>
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">G<span>.</span></span> PORTFÓLIO 3D</a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="nav-cta" href="#modelos">Explorar trabalhos <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> CRIANDO NOVOS MUNDOS EM 3D</div>
+        <h1>OLÁ, EU SOU<br><span>GUSTAVO</span><br>WARMELING<span class="period">.</span></h1>
+        <p class="hero-subtitle">Modelador 3D <b>com IA</b></p>
+        <p class="hero-text">Transformo ideias em objetos e mundos tridimensionais. Explore meu universo de criações, experimentos e modelos 3D.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#modelos">VER MEUS MODELOS <span>↓</span></a>
+          <a class="text-btn" href="#sobre">Conheça meu trabalho <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>BLENDER</span><i></i><span>3D MODELING</span><i></i><span>AI CREATION</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-label label-top">SETOR 07 / EXPLORAÇÃO</div>
+        <div class="astronaut-scene">
+          <div class="moon"></div>
+          <div class="astronaut">
+            <div class="helmet"><div class="visor"><span class="visor-glint"></span></div><div class="helmet-side"></div></div>
+            <div class="neck"></div>
+            <div class="body-suit"><div class="chest-panel"><span></span><span></span><span></span></div><div class="suit-stripe"></div></div>
+            <div class="arm arm-left"></div><div class="arm arm-right"></div>
+            <div class="leg leg-left"></div><div class="leg leg-right"></div>
+            <div class="backpack"></div>
+          </div>
+          <div class="rock rock-a"></div><div class="rock rock-b"></div><div class="rock rock-c"></div>
+          <div class="scene-ring"></div>
+        </div>
+        <div class="art-label label-bottom"><span>●</span> MISSÃO: CRIAR</div>
+      </div>
+      <div class="scroll-hint">ROLE PARA EXPLORAR <span>↓</span></div>
+    </section>
+
+    <section class="about section-wrap" id="sobre">
+      <div class="section-kicker">01 / QUEM SOU</div>
+      <div class="about-grid">
+        <h2>IDEIAS QUE<br>GANHAM <em>FORMA.</em></h2>
+        <div><p>Sou <strong>Gustavo Warmeling</strong>, modelador 3D com IA. Gosto de explorar formas, materiais e estilos para transformar conceitos em peças tridimensionais.</p><p>Este portfólio é meu espaço de exploração: aqui vou reunir modelos, projetos e novas experiências criadas ao longo da minha jornada no 3D.</p></div>
+      </div>
+      <div class="skills"><span>MODELAGEM 3D</span><span>BLENDER</span><span>LOW POLY</span><span>INTELIGÊNCIA ARTIFICIAL</span><span>ASSETS PARA JOGOS</span></div>
+    </section>
+
+    <section class="models section-wrap" id="modelos">
+      <div class="section-kicker">02 / GALERIA DE CRIAÇÕES</div>
+      <div class="section-heading"><div><h2>MEU UNIVERSO<br><em>3D.</em></h2><p>Uma coleção de ideias que saíram da imaginação e ganharam volume.</p></div>
+      </div>
+      <div class="model-grid" id="modelGrid">
+      </div>
+      <p class="gallery-note">Coleção selecionada de modelos e imagens 3D.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contato">
+      <div class="section-kicker">03 / PRÓXIMA MISSÃO</div>
+      <div class="contact-panel"><div><p class="contact-overline">VAMOS CRIAR ALGO?</p><h2>O UNIVERSO<br>É O LIMITE<span>.</span></h2><p>Obrigado por visitar meu portfólio. Novos projetos em breve.</p></div><div class="contact-orbit"><div class="contact-planet"></div><span>G.</span></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">G<span>.</span></span> GUSTAVO WARMELING</a><span>PORTFÓLIO 3D · 2026</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
