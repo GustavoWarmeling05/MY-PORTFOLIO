@@ -7,3 +7,74 @@
 .model-3d-preview .viewer-loading{position:absolute;inset:0;display:grid;place-items:center;color:#cbd4f5;font-size:11px;background:#0b122888;z-index:1}
 .file-drop small{max-width:100%;text-align:center}
 @media(max-width:560px){.model-preview.model-3d-preview{height:250px}}
+
+/* Ajustes responsivos para telas pequenas */
+@media(max-width:800px){
+  .topbar{height:auto;min-height:70px;flex-wrap:wrap;gap:10px;padding:12px 20px}
+  .topbar nav{gap:18px;justify-content:flex-end}
+  .topbar .brand{margin-right:auto}
+  .hero{min-height:auto;padding:70px 20px 55px}
+  .hero h1{font-size:clamp(42px,12vw,68px);letter-spacing:-2.5px;overflow-wrap:anywhere}
+  .hero-text{font-size:14px}
+  .hero-art{width:100%;overflow:hidden}
+  .astronaut-scene{max-width:100%}
+  .scroll-hint{display:none}
+  .section-wrap{padding:70px 20px}
+  .model-info h3{overflow-wrap:anywhere}
+  .contact-panel{min-height:260px}
+  footer{padding:24px 20px}
+}
+
+@media(max-width:560px){
+  .topbar{display:grid;grid-template-columns:auto 1fr;align-items:center}
+  .topbar nav{width:100%;gap:10px;justify-content:flex-end;font-size:10px}
+  .topbar nav a:nth-child(1){display:none}
+  .topbar .brand{font-size:8px;letter-spacing:.8px;white-space:nowrap}
+  .brand-mark{font-size:20px}
+  .hero{padding:48px 18px 45px}
+  .eyebrow{font-size:8px;letter-spacing:1.1px}
+  .hero h1{margin-top:20px;font-size:clamp(38px,13vw,54px);line-height:1.08;letter-spacing:-2px}
+  .hero-subtitle{font-size:18px}
+  .hero-text{line-height:1.65}
+  .hero-actions{width:100%;margin-top:26px;gap:14px}
+  .hero-actions .primary-btn{width:100%;justify-content:center}
+  .hero-actions .text-btn{padding:8px 0}
+  .hero-meta{width:100%;flex-wrap:wrap;margin-top:30px;line-height:1.6}
+  .hero-art{height:320px;margin-top:24px}
+  .astronaut-scene{transform:scale(.68)}
+  .label-top{top:8px}
+  .label-bottom{bottom:8px}
+  .section-wrap{padding:58px 18px}
+  .about-grid{gap:18px}
+  .about h2,.section-heading h2,.contact h2{font-size:clamp(31px,10vw,43px);letter-spacing:-1.5px}
+  .about-grid p{font-size:13px;line-height:1.7}
+  .skills{gap:7px;margin-top:26px}
+  .skills span{font-size:8px;padding:9px 10px}
+  .section-heading{margin:22px 0 28px}
+  .section-heading p{line-height:1.6}
+  .model-grid{gap:14px}
+  .model-preview,.model-preview.model-3d-preview{height:min(270px,70vw)}
+  .preview-tag{max-width:calc(100% - 28px);line-height:1.4}
+  .viewer-hint{font-size:7px;line-height:1.4;padding:0 8px}
+  .model-info{padding:15px;gap:8px}
+  .model-info h3{font-size:13px;line-height:1.35}
+  .model-info p{font-size:10px;line-height:1.4}
+  .model-number{flex:0 0 auto}
+  .gallery-note{line-height:1.5}
+  .contact{padding-top:20px}
+  .contact-panel{min-height:230px;padding:32px 22px}
+  .contact-panel p:last-child{max-width:220px;line-height:1.6}
+  .contact-orbit{right:-80px;bottom:-75px}
+  footer{align-items:flex-start;flex-direction:column;padding:24px 18px 32px}
+  footer .brand{font-size:9px}
+}
+
+@media(max-width:380px){
+  .topbar nav{gap:8px}
+  .topbar nav a:nth-child(3){display:none}
+  .hero h1{font-size:36px}
+  .hero-art{height:285px}
+  .astronaut-scene{transform:scale(.61)}
+  .hero-meta{font-size:6.5px}
+  .model-preview,.model-preview.model-3d-preview{height:230px}
+}
